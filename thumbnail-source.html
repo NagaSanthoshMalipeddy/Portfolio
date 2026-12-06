@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:627px;overflow:hidden;background:#07070d;font-family:Inter,sans-serif;color:#e8e8f0}
+.wrap{position:relative;width:1200px;height:627px;padding:64px 72px;overflow:hidden}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse 90% 90% at 30% 40%,#000 30%,transparent 100%)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px)}
+.b1{width:520px;height:520px;background:#8b5cf6;opacity:.38;right:-80px;top:-140px}
+.b2{width:420px;height:420px;background:#38e8ff;opacity:.22;left:-140px;bottom:-200px}
+.b3{width:300px;height:300px;background:#f472b6;opacity:.25;right:260px;bottom:-160px}
+svg.net{position:absolute;inset:0}
+.content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{font:700 30px "JetBrains Mono",monospace}.logo b{color:#38e8ff;font-weight:700}
+.pill{font:500 18px "JetBrains Mono",monospace;color:#38e8ff;border:1px solid rgba(56,232,255,.35);background:rgba(56,232,255,.06);padding:10px 20px;border-radius:999px;display:flex;align-items:center;gap:10px}
+.pill i{width:10px;height:10px;border-radius:50%;background:#34d399;box-shadow:0 0 12px #34d399}
+.mid{margin-top:auto;margin-bottom:auto}
+.hello{font:500 24px "JetBrains Mono",monospace;color:#9a9ab0;margin-bottom:14px}
+.hello span{color:#c792ea}
+h1{font-size:84px;font-weight:800;letter-spacing:-3px;line-height:1.02}
+.grad{background:linear-gradient(110deg,#38e8ff,#8b5cf6 55%,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:32px;font-weight:700;margin-top:18px;color:#e8e8f0}
+.role em{font-style:normal;color:#9a9ab0;font-weight:500}
+.chips{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.chips span{font:500 18px "JetBrains Mono",monospace;padding:8px 16px;border-radius:999px;background:rgba(139,92,246,.14);border:1px solid rgba(139,92,246,.4);color:#ddd0ff}
+.bottom{display:flex;justify-content:space-between;align-items:flex-end}
+.url{font:500 22px "JetBrains Mono",monospace;color:#9a9ab0}.url b{color:#e8e8f0;font-weight:500}
+.stats{display:flex;gap:36px}
+.stat{text-align:right}.stat b{display:block;font-size:34px;font-weight:800;background:linear-gradient(110deg,#38e8ff,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}
+.stat span{font-size:15px;color:#9a9ab0}
+.code{position:absolute;right:72px;top:150px;z-index:2;width:380px;border-radius:16px;background:rgba(14,14,26,.85);border:1px solid rgba(255,255,255,.1);box-shadow:0 30px 80px -20px rgba(0,0,0,.9),0 0 60px -10px rgba(139,92,246,.45);font:400 15px/1.75 "JetBrains Mono",monospace;overflow:hidden;transform:rotate(2deg)}
+.bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.07)}
+.bar i{width:11px;height:11px;border-radius:50%}
+.code pre{padding:16px 20px;font:inherit;color:#c9d1e8}
+.k{color:#c792ea}.t{color:#ffcb6b}.s{color:#c3e88d}.f{color:#82aaff}.n{color:#f78c6c}
+</style></head>
+<body><div class="wrap">
+<div class="grid"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<svg class="net" width="1200" height="627" id="net"></svg>
+<div class="code"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+<pre><span class="k">var</span> me = <span class="k">new</span> <span class="t">Engineer</span> {
+  Role    = <span class="s">"Software Engineer"</span>,
+  Company = <span class="s">"Microsoft"</span>,
+  Stack   = [<span class="s">"C#"</span>, <span class="s">".NET"</span>, <span class="s">"Java"</span>],
+  Focus   = <span class="s">"Scalable systems"</span>
+};
+
+<span class="k">await</span> me.<span class="f">ShipAsync</span>(<span class="n">100</span>.<span class="f">Percent</span>());</pre></div>
+<div class="content">
+  <div class="top"><div class="logo"><b>&lt;</b>NS<b>/&gt;</b></div><div class="pill"><i></i>Portfolio</div></div>
+  <div class="mid">
+    <div class="hello">// welcome to my portfolio</div>
+    <h1>Naga Santhosh<br><span class="grad">Malipeddy</span></h1>
+    <div class="role">Software Engineer <em>@ Microsoft</em></div>
+    <div class="chips"><span>C#</span><span>.NET</span><span>Java</span><span>System Design</span><span>REST APIs</span></div>
+  </div>
+  <div class="bottom">
+    <div class="url">nagasanthoshmalipeddy.github.io/<b>Portfolio</b></div>
+    <div class="stats"><div class="stat"><b>3.5+</b><span>years exp</span></div><div class="stat"><b>~50%</b><span>latency cut</span></div><div class="stat"><b>18</b><span>countries</span></div></div>
+  </div>
+</div>
+</div>
+<script>
+const s=document.getElementById('net');let seed=7;const r=()=>((seed=seed*16807%2147483647)/2147483647);
+const cols=['56,232,255','139,92,246','244,114,182'];const pts=Array.from({length:46},()=>({x:r()*1200,y:r()*627,c:cols[Math.floor(r()*3)]}));
+let h='';for(let i=0;i<pts.length;i++){for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i].x-pts[j].x,pts[i].y-pts[j].y);if(d<150)h+=`<line x1="${pts[i].x}" y1="${pts[i].y}" x2="${pts[j].x}" y2="${pts[j].y}" stroke="rgba(${pts[i].c},${.22*(1-d/150)})"/>`}}
+pts.forEach(p=>h+=`<circle cx="${p.x}" cy="${p.y}" r="${1.4+r()*1.6}" fill="rgba(${p.c},.75)"/>`);s.innerHTML=h;
+</script>
+</body></html>
